@@ -1,0 +1,38 @@
+# =========================
+# Operating System files
+# =========================
+.DS_Store
+Thumbs.db
+__MACOSX
+__MACOSX/
+._*
+# =========================
+# Editor / IDE settings
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs (if any)
+# =========================
+*.log
+
+# =========================
+# Environment variables
+# =========================
+.env
+.env.*
+
+# =========================
+# Temporary / backup files
+# =========================
+*.tmp
+*.swp
+*~
+
+# =========================
+# Optional build output
+# (only if you generate files)
+# =========================
+dist/
+build/
